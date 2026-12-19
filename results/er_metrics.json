@@ -1,0 +1,92 @@
+{
+  "thresholds": {
+    "auto_match": 0.65,
+    "review_lower": 0.45,
+    "weights": {
+      "email": 0.35,
+      "phone": 0.25,
+      "name": 0.4
+    },
+    "name_floor": 0.6
+  },
+  "records": {
+    "crm_rows_raw": 545,
+    "crm_rows_after_exact_dedup": 539,
+    "true_customers": 420,
+    "resolved_customers": 460
+  },
+  "blocking": {
+    "all_possible_pairs": 144991,
+    "candidate_pairs": 284,
+    "reduction": 0.998,
+    "blocking_recall": 0.9779
+  },
+  "at_auto_threshold": {
+    "true_pairs": 136,
+    "predicted_pairs": 87,
+    "tp": 87,
+    "fp": 0,
+    "fn": 49,
+    "precision": 1.0,
+    "recall": 0.6397,
+    "f1": 0.7803
+  },
+  "review_band": {
+    "pairs_in_review_band": 42,
+    "true_matches_in_band": 39,
+    "share_true_in_band": 0.929,
+    "true_match_rate_above_band": 1.0,
+    "true_match_rate_below_band": 0.069,
+    "f1_auto_only": 0.7803,
+    "f1_if_band_reviewed": 0.9697,
+    "recall_if_band_reviewed": 0.9412,
+    "precision_if_band_reviewed": 1.0
+  },
+  "best_f1_in_sweep": {
+    "threshold": 0.45,
+    "true_pairs": 136.0,
+    "predicted_pairs": 140.0,
+    "tp": 128.0,
+    "fp": 12.0,
+    "fn": 8.0,
+    "precision": 0.9143,
+    "recall": 0.9412,
+    "f1": 0.9275
+  },
+  "linkage": {
+    "bookings": {
+      "rows": 7934,
+      "linked": 7818,
+      "unlinked": 116,
+      "true_orphans": 59,
+      "orphans_correctly_left_unlinked": 47,
+      "link_precision": 0.9985,
+      "accuracy": 0.9898
+    },
+    "tickets": {
+      "rows": 450,
+      "linked": 432,
+      "unlinked": 18,
+      "true_orphans": 18,
+      "orphans_correctly_left_unlinked": 16,
+      "link_precision": 0.9954,
+      "accuracy": 0.9911
+    }
+  },
+  "link_methods": {
+    "bookings": {
+      "email": 7065,
+      "phone": 408,
+      "name_key": 345,
+      "ambiguous_name_key": 70,
+      "unmatched": 46
+    },
+    "tickets": {
+      "email": 397,
+      "name_key": 26,
+      "unmatched": 16,
+      "phone": 9,
+      "ambiguous_name_key": 2
+    }
+  }
+}

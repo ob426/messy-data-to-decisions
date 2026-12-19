@@ -1,0 +1,6 @@
+issue_rank,category,open_tickets,customers_affected,high_priority,avg_age_days,older_than_30_days,value_of_affected_customers_gbp,oldest_open_ticket
+1,billing,12,12,2,186,9,5147.7,Charged twice for May (914 days)
+2,scheduling,9,8,1,374,9,2862.2,Class moved without notice (673 days)
+3,app_login,7,7,3,294,6,3146.6,App shows wrong balance (809 days)
+4,facilities,5,5,2,385,5,1092.4,Car park full again (819 days)
+5,instructor,4,4,1,118,3,1910.5,Instructor late (248 days)

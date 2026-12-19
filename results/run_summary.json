@@ -1,0 +1,23 @@
+{
+  "as_of": "2026-11-30",
+  "customers": 460,
+  "active_customers": 67,
+  "revenue_total_gbp": 130550.7,
+  "revenue_last_12m_gbp": 51734.1,
+  "lessons_completed": 6693,
+  "top_decile_revenue_share_pct": 32.8,
+  "at_risk_customers": 33,
+  "at_risk_value_gbp": 15893.4,
+  "at_risk_with_open_tickets": 5,
+  "open_tickets": 37,
+  "dq_violations_before": 29437,
+  "dq_violations_after": 108,
+  "er_precision": 1.0,
+  "er_recall": 0.6397,
+  "er_f1": 0.7803,
+  "booking_link_accuracy": 0.9898,
+  "quarantine": 134,
+  "review": 40,
+  "unattributed_bookings": 116,
+  "unattributed_gbp": 1972.8
+}

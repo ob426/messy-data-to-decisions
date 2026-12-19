@@ -1,0 +1,8 @@
+lens,customer_group,customers,avg_lessons_completed,rebooked_within_30d_pct,still_active_pct
+ticket_volume,0 tickets,178,10.3,,14.9
+ticket_volume,1 ticket,124,15.0,81.5,11.3
+ticket_volume,2+ tickets,116,25.1,99.1,18.1
+first_ticket_speed,closed within 7 days,103,23.1,94.2,19.4
+first_ticket_speed,closed in 8-30 days,68,19.5,94.1,16.2
+first_ticket_speed,closed after 30+ days,54,15.6,81.5,3.7
+first_ticket_speed,still open,15,14.7,73.3,13.3

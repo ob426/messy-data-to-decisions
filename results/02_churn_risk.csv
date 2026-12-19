@@ -1,0 +1,34 @@
+contact_priority,customer_id,full_name,email,phone,lessons_completed,lifetime_value_gbp,last_lesson,days_since_last_lesson,usual_gap_days,open_tickets,reason
+1,CUS-00210,Lucy Cooper,lucycooper@example.org,07700900905,32,540.6,2026-07-06,147,14,1,No lesson for 147 days (usually every 14 days); 1 unresolved ticket(s): billing
+2,CUS-00323,Rhys Watson,rhys_watson13@example.net,07700900919,25,372.0,2026-08-02,120,11,2,No lesson for 120 days (usually every 11 days); 2 unresolved ticket(s): scheduling
+3,CUS-00396,Eleanor Thompson,ethompson66@example.com,07700900796,19,280.5,2026-09-14,77,10,1,No lesson for 77 days (usually every 10 days); 1 unresolved ticket(s): scheduling
+4,CUS-00386,Freya Watson,freya_watson35@example.net,07700900269,17,255.0,2026-08-20,102,11,1,No lesson for 102 days (usually every 11 days); 1 unresolved ticket(s): facilities
+5,CUS-00395,Benjamin Morris,benjamin_morris9@example.org,07700900462,7,105.0,2026-07-09,144,21,1,No lesson for 144 days (usually every 21 days); 1 unresolved ticket(s): billing
+6,CUS-00086,Ruby Collins,rubycollins@example.org,07700900960,76,2507.6,2026-09-13,78,10,0,No lesson for 78 days (usually every 10 days)
+7,CUS-00116,Rebecca Evans,revans77@example.org,07700900966,69,1107.6,2026-06-25,158,9,0,No lesson for 158 days (usually every 9 days)
+8,CUS-00299,Alexander Khan,alexander.khan64@example.net,07700900075,28,952.0,2026-08-02,120,11,0,No lesson for 120 days (usually every 11 days)
+9,CUS-00348,Grace Johnson,grace.johnson57@example.com,07700900481,25,911.6,2026-06-25,158,8,0,No lesson for 158 days (usually every 8 days)
+10,CUS-00160,Edward Nowak,edwardnowak@example.com,07700900862,45,838.5,2026-06-25,158,12,0,No lesson for 158 days (usually every 12 days)
+11,CUS-00350,Katherine Cooper,katherinecooper@example.org,07700900815,21,710.6,2026-07-05,148,10,0,No lesson for 148 days (usually every 10 days)
+12,CUS-00203,Stephanie Morgan,smorgan55@example.org,07700900605,47,697.5,2026-07-20,133,10,0,No lesson for 133 days (usually every 10 days)
+13,CUS-00095,Steephanie Hill,stephanie_hill86@example.net,07700900804,41,690.0,2026-07-25,128,18,0,No lesson for 128 days (usually every 18 days)
+14,CUS-00346,Megan Scott,megan_scott99@example.com,07700900730,19,639.2,2026-07-02,151,11,0,No lesson for 151 days (usually every 11 days)
+15,CUS-00166,Victoria Collins,victoria_collins36@example.com,07700900772,36,535.5,2026-07-18,135,15,0,No lesson for 135 days (usually every 15 days)
+16,CUS-00311,Kwame Clarke,kwameclarke@example.org,07700900525,20,490.7,2026-06-12,171,13,0,No lesson for 171 days (usually every 13 days)
+17,CUS-00324,Nicholas Harris,nicholasharris@example.com,07700900045,25,459.0,2026-08-03,119,11,0,No lesson for 119 days (usually every 11 days)
+18,CUS-00344,Leo Okafor,leo.okafor55@example.org,07700900801,23,427.5,2026-07-18,135,10,0,No lesson for 135 days (usually every 10 days)
+19,CUS-00334,Victoria Chen,vchen78@example.net,07700900348,28,414.0,2026-07-13,140,8,0,No lesson for 140 days (usually every 8 days)
+20,CUS-00338,Andrew Martin,andrew.martin56@example.org,07700900124,14,376.5,2026-07-21,132,17,0,No lesson for 132 days (usually every 17 days)
+21,CUS-00389,Andrew Bennett,andrew.bennett14@example.com,01632960425,19,282.0,2026-09-28,63,12,0,No lesson for 63 days (usually every 12 days)
+22,CUS-00418,Ethan Johnson,ethanjohnson@example.org,07700900490,16,268.6,2026-09-22,69,9,0,No lesson for 69 days (usually every 9 days)
+23,CUS-00387,Rebecca Jones,rjones79@example.com,07700900220,19,267.0,2026-08-04,118,9,0,No lesson for 118 days (usually every 9 days)
+24,CUS-00376,Priya Lewis,priya.lewis82@example.net,07700900153,17,253.5,2026-06-17,166,9,0,No lesson for 166 days (usually every 9 days)
+25,CUS-00390,Robert Cook,robertcook@example.net,07700900560,15,251.6,2026-08-28,94,13,0,No lesson for 94 days (usually every 13 days)
+26,CUS-00423,Victoria Clarke,victoriaclarke@example.net,07700900317,15,223.5,2026-09-14,77,9,0,No lesson for 77 days (usually every 9 days)
+27,CUS-00330,Catherine Morgan,catherinemorgan@example.com,01632960611,13,190.5,2026-06-06,177,16,0,No lesson for 177 days (usually every 16 days)
+28,CUS-00411,Sophie Walker,sophie_walker3@example.net,07700900480,12,180.0,2026-08-20,102,11,0,No lesson for 102 days (usually every 11 days)
+29,CUS-00409,Oscar Morris,oscar_morris89@example.org,07700900468,11,160.5,2026-09-14,77,15,0,No lesson for 77 days (usually every 15 days)
+30,CUS-00413,Chlooe Thompson,cthompson12@example.net,01632960364,9,151.3,2026-07-03,150,10,0,No lesson for 150 days (usually every 10 days)
+31,CUS-00367,Richard Clark,rclark54@example.org,07700900501,10,150.0,2026-06-14,169,16,0,No lesson for 169 days (usually every 16 days)
+32,CUS-00419,Joseph Lewis,joseph_lewis66@example.com,07700900427,7,102.0,2026-06-12,171,8,0,No lesson for 171 days (usually every 8 days)
+33,CUS-00428,Edward Scott,edwardscott@example.net,07700900991,6,102.0,2026-07-21,132,10,0,No lesson for 132 days (usually every 10 days)

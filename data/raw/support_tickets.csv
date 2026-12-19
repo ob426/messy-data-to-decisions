@@ -1,0 +1,451 @@
+ticket_id,opened_at,closed_at,contact_email,contact_phone,contact_name,category,priority,status,subject
+T-5001,05/02/2025 11:55,2025-02-11 10:12,mphillips77@example.net,,Margaret Phillips,reschedule,P1,done,Lesson cancelled at short notice
+T-5002,11 May 2026 14:05,16/05/2026 12:20,,,Grace Walker,Billing,P3,Closed - fixed,Refund not received
+T-5003,08/07/2026 12:30,14/07/2026 19:41,Grace.Walker49@example.org,,Grace Walker,Payment,High,Closed - fixed,Charged twice for July
+T-5004,02-09-2024 18:00,20240910 10:20,cmurphy46@example.net,07700 900514,"MURPHY, Callum",Timetable,P1,closed,Can't move my September slot
+T-5005,20250818 17:00,2025-08-28 19:20,CMURPHY46@EXAMPLE.NET,+44 7700 900514,Callum Murphy,password reset,Low,resolved,Password reset email missing
+T-5006,15-10-2026 14:05,,siobhanthompson@example.net,,Siobhan Thompson,teacher feedback,high,In progress,Instructor late
+T-5007,2026-11-05 18:55,2026-11-06 08:30,SIOBHANTHOMPSON@EXAMPLE.NET,+44 (0)7700 900974,Siobhan Thompson,reschedule,,closed,Can't move my November slot
+T-5008,07 Jun 2025 09:00,"Jun 11, 2025 17:05",FFONGREEN554@EXAMPLE.NET,+44 7700 900880,Ffion Green,Timetable,2,Closed - fixed,Class moved without notice
+T-5009,2025-04-04 08:55,20250412 18:20, alewis72@example.com ,,Amelia Lewis,Lesson cancellation,medium,done,Can't move my April slot
+T-5010,"Apr 07, 2025 13:00",14/07/2025 16:05,zaracarter@example.org,,zara carter,password reset,,resolved,App shows wrong balance
+T-5011,28/04/2025 09:55,2025-05-05 17:41,LUCYCOOPER@EXAMPLE.ORG,,Lucy Cooper,Changing rooms,P2,Closed - fixed,Car park full again
+T-5012,2025-05-26 15:30,31/05/2025 08:30,Lucycooper@example.org,,Lucy Cooper,Payment,Normal,Resolved,Charged twice for May
+T-5013,2026-04-13 12:05,30/04/2026 09:05,lucycooper@example.org,(07700) 900 905,lucy cooper,Payment,Low,resolved,Refund not received
+T-5014,26/05/2026 17:12,12 Jul 2026 17:05,,07700 900905,Lucy Cooper,Timetable,P2,Resolved,Class moved without notice
+T-5015,2026-07-06 18:41,,lucycooper@example.org,+44 (0)7700 900905,Lucy Cooper,Billing,P2,OPEN - awaiting reply,Refund not received
+T-5016,28/06/2024 14:20,23/07/2024 08:00,ethan_king61@example.org,07700900228,Ethan King,Booking,High,Resolved,Lesson cancelled at short notice
+T-5017,2024-07-13 15:55,2024-07-14 09:20,ETHAN_KING61@EXAMPLE.ORG,07700900228,Ethan King,Booking app,medium,Closed - fixed,App shows wrong balance
+T-5018,25/12/2024 18:12,02/05/2025 18:55,ETHAN_KING61@EXAMPLE.ORG,,ethan king,slot change,2,Resolved,Class moved without notice
+T-5019,08 Feb 2025 13:20,2025-02-27 11:55, ethan_king61@example.org ,,Ethan King,billing issue,P2,done,Direct debit amount wrong
+T-5020,2026-01-10 19:05,2026-01-20 16:30,Zaramitchell@example.net,,Zara Mitchell,Refund request,high,resolved,Charged twice for January
+T-5021,18-04-2024 12:41,25-04-2024 13:12,,,ravi phillips,Refund request,2,Closed - fixed,Refund not received
+T-5022,29/05/2024 14:20,,OSCARHALL@EXAMPLE.COM,,Oscar Hall,Billing,medium,Open,Charged twice for May
+T-5023,20251001 09:41,07-10-2025 19:12,Callumchen@example.org,,"CHEN, Callum",Lesson cancellation,medium,Resolved,Class moved without notice
+T-5024,2026-02-24 08:20,2026-03-05 18:55,Imogen.Watson83@example.org,,Imogen Watson,billing issue,P2,closed,Charged twice for February
+T-5025,25/10/2024 19:41,2025-08-10 15:05,Benjaminbegum@example.net,07700 900586,Benjamin Begum,slot change,2,closed,Lesson cancelled at short notice
+T-5026,20260627 10:41,20260709 11:41,ROBERTCOOK@EXAMPLE.NET,,Robert Cook,Billing,P3,closed,Refund not received
+T-5027,24/08/2026 15:00,2026-08-27 12:20,robertcook@example.net,,Robert Cook,reschedule,medium,done,Lesson cancelled at short notice
+T-5028,2025-07-02 09:30,2025-07-14 16:00,kwame_fraser81@example.com,07700900748,Kwame Fraser,Timetable,2,closed,Lesson cancelled at short notice
+T-5029,"Aug 25, 2025 17:12",2025-08-28 13:55,Kwame_Fraser81@example.com,,Kwame Fraser,Refund request,High,done,Charged twice for August
+T-5030,2025-09-09 09:30,11-05-2026 13:00,kwame_fraser81@example.com,,"FRASER, Kwame",charged twice,high,Resolved,Charged twice for September
+T-5031,20/05/2025 13:41,2025-06-19 14:20,,,Victoria Cooper,Website,,done,Can't log in to the app
+T-5032,2026-02-06 19:41,2026-02-10 10:20,oclarke85@example.net,,Oscar Clarke,reschedule,P1,Resolved,Lesson cancelled at short notice
+T-5033,2026-06-27 14:20,, oclarke85@example.net ,,Oscar Clarke,charged twice,P3,open ,Direct debit amount wrong
+T-5034,19/08/2026 13:05,2026-09-15 16:20,OCLARKE85@EXAMPLE.NET,,Oscar Clarke,app login,P3,Closed - fixed,App shows wrong balance
+T-5035,2024-08-19 16:05,2025-06-07 19:12,MEIHARRIS@EXAMPLE.ORG,,Mei Harris,cold pool,Low,Closed - fixed,Changing room not cleaned
+T-5036,2025-06-22 15:20,16 Jul 2025 11:00,noah_clarke70@example.com,,"CLARKE, Noah",Instructor,,resolved,Child not moved up a level
+T-5037,"Oct 22, 2025 12:41",24 Oct 2025 17:30,Noah_Clarke70@example.com,,Noah Clarke,billing issue,Low,Resolved,Refund not received
+T-5038,15/12/2025 10:20,2026-03-30 13:05,noah_clarke70@example.com,,Noah Clarke,Instructor,High,Resolved,Child not moved up a level
+T-5039,27 Jan 2026 18:20,2026-11-15 19:12,noah_clarke70@example.com,,noah clarke,Pool temp,High,done,Changing room not cleaned
+T-5040,2025-07-06 12:00,11 Jul 2025 15:05,Imogen_Thompson20@example.org,,Imogen Thompson,Lesson cancellation,Low,done,Class moved without notice
+T-5041,16/04/2026 09:55,2026-09-29 10:12,Imogen_Thompson20@example.org,,Imogen Thompson,slot change,P2,closed,Can't move my April slot
+T-5042,03-05-2024 13:12,"May 13, 2024 09:30", elizabethdavies@example.com ,07700900451,Elizabeth Davies,Refund request,high,Closed - fixed,Refund not received
+T-5043,2024-06-25 19:05,02/07/2024 10:00,elizabethdavies@example.com,,Elizabeth Davies,reschedule,Low,Closed - fixed,Can't move my June slot
+T-5044,2024-07-26 14:05,2025-04-18 14:05, elizabethdavies@example.com ,,Elizabeth Davies,Payment,P3,closed,Charged twice for July
+T-5045,09/03/2026 19:00,2026-03-11 15:12,,,Amelia Shaw,Timetable,high,Resolved,Class moved without notice
+T-5046,2026-08-05 11:30,06/08/2026 16:05, amelia_shaw47@example.net ,,Amelia Shaw,Booking,P3,resolved,Can't move my August slot
+T-5047,31/07/2024 19:05,06-08-2024 19:12,Sophie.Thomas93@example.net,,Sophie Thomas,Payment,high,resolved,Direct debit amount wrong
+T-5048,2025-01-29 18:00,05 Feb 2025 18:55,SOPHIE.THOMAS93@EXAMPLE.NET,,"THOMAS, Sophie",reschedule,medium,resolved,Can't move my January slot
+T-5049,2026-02-07 09:20,06/03/2026 16:41,amelia.fraser36@example.org,(07700) 900 100,Amelia Fraser,slot change,P1,Resolved,Can't move my February slot
+T-5050,20-11-2023 16:30,2023-11-27 18:00,Amelia.King96@example.com,,Amelia King,Timetable,2,Resolved,Lesson cancelled at short notice
+T-5051,30/11/2023 09:20,12/12/2023 14:41,AMELIA.KING96@EXAMPLE.COM,,Amelia King,teacher feedback,medium,closed,Instructor late
+T-5052,2025-02-01 08:00,08 Feb 2025 12:12,,,Ruby Clarke,Pool temp,medium,closed,Car park full again
+T-5053,2026-01-26 09:00,"Feb 13, 2026 18:55",lucybegum@example.net,,Lucy Begum,Refund request,P1,closed,Charged twice for January
+T-5054,2026-02-28 17:30,07/08/2026 10:20,wbennett68@example.com,,William Bennett,cold pool,,Resolved,Car park full again
+T-5055,20/03/2026 09:30,2026-03-22 16:05,wbennett68@example.com,+44 (0)1632 960393,william bennett,charged twice,P1,closed,Refund not received
+T-5056,09/05/2026 10:41,15/05/2026 11:05,wbennett68@example.com,,William Bennett,billing issue,P1,closed,Refund not received
+T-5057,2025-05-29 15:00,03 Jun 2025 13:00,Isla.Wood45@example.com,,Isla Wood,Changing rooms,Low,resolved,Car park full again
+T-5058,2026-01-10 12:55,2026-01-12 12:41,kwameclarke@example.org,,kwame clarke,Timetable,high,closed,Class moved without notice
+T-5059,20260116 10:12,2026-01-28 19:12,Kwameclarke@example.org,07700900525,Kwame Clarke,slot change,,Resolved,Can't move my January slot
+T-5060,2026-06-15 12:55,2026-06-17 08:00,Kwameclarke@example.org,,Kwame Clarke,Changing rooms,P3,done,Changing room not cleaned
+T-5061,2024-09-11 17:12,,mei_richardson81@example.org,,Mei Richardson,Website,,pending,App shows wrong balance
+T-5062,20251003 17:00,06/10/2025 09:05,Ttaylor15@example.org,,Thomas Taylor,Changing rooms,medium,done,Pool too cold on Friday
+T-5063,07/06/2026 10:20,08 Jun 2026 18:41,Ttaylor15@example.org,,Thomas Taylor,Timetable,Low,Resolved,Class moved without notice
+T-5064,"May 07, 2025 19:05",2025-11-02 15:05,NOAH.HARRIS4@EXAMPLE.ORG,,Noah Harris,Timetable,P2,done,Can't move my May slot
+T-5065,20260504 15:20,10-05-2026 16:41,vchen78@example.net,,Victoria Chen,Refund request,medium,resolved,Refund not received
+T-5066,20251009 10:55,16/10/2025 11:05,,,zara smith,slot change,Normal,closed,Class moved without notice
+T-5067,20241011 10:55,15 Oct 2024 11:05,REVANS77@EXAMPLE.ORG,07700 900966,Rebecca Evans,lockers,,done,Pool too cold on Friday
+T-5068,2025-01-11 08:12,2025-01-17 13:00,REVANS77@EXAMPLE.ORG,,"EVANS, Rebecca",Parking,P2,resolved,Car park full again
+T-5069,25/04/2026 18:00,2026-04-29 12:05,revans77@example.org,,"EVANS, Rebecca",Booking,high,Resolved,Lesson cancelled at short notice
+T-5070,25 Feb 2025 18:30,"Oct 06, 2025 09:00",HANNAHMORIS623@EXAMPLE.ORG,,hannah morris,Timetable,Normal,done,Lesson cancelled at short notice
+T-5071,2026-02-27 19:30,05-03-2026 13:20,zaramurphy@example.com,+44 7700 900897,Zara Murphy,billing issue,high,Resolved,Charged twice for February
+T-5072,26 Oct 2024 15:30,"Nov 02, 2024 16:00",JOSEPH.DAVIES7@EXAMPLE.COM,,Joseph Davies,Refund request,high,Resolved,Direct debit amount wrong
+T-5073,12 Apr 2026 14:55,19/04/2026 11:00,joseph.davies7@example.com,,Joseph Davies,slot change,Low,closed,Class moved without notice
+T-5074,09/06/2026 10:30,11/06/2026 13:30,joseph.davies7@example.com,,Joseph Davies,lockers,P1,closed,Changing room not cleaned
+T-5075,31/08/2026 08:12,"Sep 04, 2026 10:12",joseph.davies7@example.com,,Joseph Davies,slot change,,closed,Lesson cancelled at short notice
+T-5076,28/11/2026 12:12,,cchen56@example.net,,Catherine Chen,Billing,Normal,OPEN - awaiting reply,Refund not received
+T-5077,26 Dec 2024 12:12,"May 15, 2025 08:55",thomas_evans16@example.org,,Thomas Evans,billing issue,medium,closed,Refund not received
+T-5078,2025-09-20 18:55,"Nov 09, 2025 12:12",RICHARD.MOORE13@EXAMPLE.COM,,Richard Moore,billing issue,medium,Closed - fixed,Charged twice for September
+T-5079,2026-11-30 15:12,,jwalker71@example.org,,James Walker,teacher feedback,Low,open ,Instructor late
+T-5080,20251012 18:30,04/08/2026 14:41,noah.begum57@example.org,,Noah Begum,Booking,Normal,closed,Can't move my October slot
+T-5081,2026-10-06 08:05,2026-10-11 19:05,FFION_EVANS24@EXAMPLE.ORG,(07700) 900 372,Ffion Evans,lockers,P2,Resolved,Changing room not cleaned
+T-5082,20 Nov 2026 08:41,22/11/2026 10:41,,07700 900372,Ffion Evans,Payment,,done,Refund not received
+T-5083,07/06/2024 18:55,2024-06-08 09:00,vshaw2@example.com,,Victoria Shaw,Payment,Low,Closed - fixed,Charged twice for June
+T-5084,20240629 14:30,18/07/2024 10:00,vshaw2@example.com,,victoria shaw,Refund request,Low,done,Charged twice for June
+T-5085,2024-07-03 16:12,2024-12-24 15:12,vshaw2@example.com,,Victoria Shaw,Website,medium,closed,Password reset email missing
+T-5086,29-01-2026 16:41,10/02/2026 18:30,,(07700) 900 092,Benjamin Scott,reschedule,high,done,Can't move my January slot
+T-5087,2026-03-27 08:41,"Apr 19, 2026 14:30",benjaminscott@example.net,,  Benjamin Scott,Changing rooms,high,Resolved,Changing room not cleaned
+T-5088,2026-04-10 15:00,14-04-2026 10:41,Benjaminscott@example.net,,Benjamin Scott,charged twice,medium,Resolved,Direct debit amount wrong
+T-5089,"Aug 21, 2024 18:30",27/08/2024 13:00,richard.moore73@example.com,01632 960434,Richard Moore,password reset,Normal,done,App shows wrong balance
+T-5090,20241102 16:00,03/11/2024 11:30,richard.moore73@example.com,+44 1632 960434,"MOORE, Richard",Booking app,Low,closed,App shows wrong balance
+T-5091,08 Jan 2025 14:55,31/01/2025 15:00,richard.moore73@example.com,,Richard Moore,Booking,medium,Resolved,Lesson cancelled at short notice
+T-5092,24/04/2026 10:41,26-04-2026 18:41,sophierichardson@example.net,07700 900567,Sophie Richardson,Booking,,closed,Can't move my April slot
+T-5093,23 Jun 2024 17:30,25/06/2024 11:12,richard.begum91@example.org,07700 900888,"BEGUM, Richard",Parking,Low,Resolved,Changing room not cleaned
+T-5094,2024-06-27 08:05,24/10/2024 18:55,Richard.Begum91@example.org,,Richard Begum,billing issue,Normal,done,Direct debit amount wrong
+T-5095,2025-10-11 12:12,2025-10-16 11:41,,,"DAVIS, Siobhan",Refund request,medium,closed,Refund not received
+T-5096,2025-09-30 13:41,02 Oct 2025 09:41,AMELIA.PRICE38@EXAMPLE.COM,,Amelia Price,Booking app,medium,closed,App shows wrong balance
+T-5097,31/05/2026 10:20,"Jun 30, 2026 12:12",ETHAN.PATEL76@EXAMPLE.NET,(07700) 900 821,Ethan Patel,password reset,2,closed,Can't log in to the app
+T-5098,05-07-2026 10:00,20260709 14:30,Ethan.Patel76@example.net,,"PATEL, Ethan",Refund request,High,resolved,Refund not received
+T-5099,07 Jan 2026 13:41,12/05/2026 08:05,tomaszbrown@example.org,,Tomasz Brown,cold pool,P1,done,Car park full again
+T-5100,2026-04-05 08:00,12/04/2026 12:55,tomaszbrown@example.org,+44 7700 900768,Tomasz Brown,Payment,P3,resolved,Refund not received
+T-5101,30/08/2024 13:41,03 Sep 2024 12:41,Rkhan78@example.org,,Richard Khan,Coach,2,Resolved,Child not moved up a level
+T-5102,13/09/2024 17:20,2024-09-20 18:41,RKHAN78@EXAMPLE.ORG,,Richard Khan,Payment,,closed,Direct debit amount wrong
+T-5103,2024-10-04 15:12,2024-10-08 10:12,rkhan78@example.org,,Richard Khan,Payment,P2,Resolved,Direct debit amount wrong
+T-5104,2025-03-29 14:00,20250903 09:12,rkhan78@example.org,+44 7700 900887,Richard Khan,Instructor,,closed,Instructor late
+T-5105,2025-07-27 11:00,2025-11-04 18:41, rokafor1@example.org ,,  Richard Okafor,billing issue,High,done,Direct debit amount wrong
+T-5106,16/09/2025 09:00,24/09/2025 16:12,rokafor1@example.org,,Richard Okafor,Booking,P3,done,Lesson cancelled at short notice
+T-5107,2025-12-13 08:05,11/01/2026 16:41,jbegum27@example.org,07700900896,Jonathan Begum,lockers,Normal,resolved,Pool too cold on Saturday
+T-5108,07/02/2026 08:30,09/02/2026 11:41,JBEGUM27@EXAMPLE.ORG,,"BEGUM, Jonathan",Pool temp,,Closed - fixed,Pool too cold on Saturday
+T-5109,14/08/2025 18:00,2025-08-16 09:55,noah_roberts47@example.com,,Noah Roberts,Lesson cancellation,medium,done,Lesson cancelled at short notice
+T-5110,2025-09-11 15:05,2025-09-21 15:05,noah_roberts47@example.com,,"ROBERTS, Noah",Booking,high,done,Class moved without notice
+T-5111,2025-11-29 13:12,23 Jun 2026 16:12, margarethall@example.com ,,Margaret Hall,billing issue,medium,resolved,Direct debit amount wrong
+T-5112,03/02/2026 09:00,07 Feb 2026 11:55,MARGARETHALL@EXAMPLE.COM,+44 7700 900864,Margaret Hall,charged twice,,done,Refund not received
+T-5113,2026-07-30 14:05,2026-08-01 10:55,Ethanjohnson@example.org,07700900490,Ethan Johnson,Lesson cancellation,medium,Resolved,Class moved without notice
+T-5114,26 Oct 2026 14:05,,ELIZABETH_PRICE69@EXAMPLE.ORG,+44 (0)1632 960245,Elizabeth Price,Parking,P3,In progress,Pool too cold on Monday
+T-5115,25/09/2025 18:12,2025-09-29 12:12,ameilawright307@example.com,,Amelia Wright,slot change,High,Closed - fixed,Can't move my September slot
+T-5116,"Oct 10, 2025 15:20",2025-10-16 18:30,ameilawright307@example.com,07700-900928,Amelia Wright,Refund request,P2,done,Refund not received
+T-5117,11/12/2025 10:30,17 Dec 2025 14:55,ameilawright307@example.com,,Amelia Wright,Parking,2,resolved,Car park full again
+T-5118,27 Mar 2025 11:55,20250329 10:30,CJAMES26@EXAMPLE.NET,07700 900784,Chloe James,charged twice,High,done,Direct debit amount wrong
+T-5119,28-08-2025 15:05,,cjames26@example.net,+44 7700 900784,"JAMES, Chloe",Timetable,,pending,Lesson cancelled at short notice
+T-5120,26/01/2025 17:00,02/02/2025 10:41,Rhys_Bell72@example.org,,Rhys Bell,Booking,2,done,Lesson cancelled at short notice
+T-5121,26 Aug 2025 12:20,12 Sep 2025 09:41,Rhys_Bell72@example.org,07700900132,Rhys Bell,Billing,medium,resolved,Refund not received
+T-5122,2026-01-03 19:12,01/02/2026 16:12,ravi_cook6@example.org,,"COOK, Ravi",charged twice,2,done,Direct debit amount wrong
+T-5123,05 Aug 2025 11:55,31/08/2025 15:12,tomasz.begum98@example.org,,Tomasz Begum,Billing,High,closed,Charged twice for August
+T-5124,22 Aug 2024 08:00,26/08/2024 13:12,richardthompson@example.net,,Richard Thompson,reschedule,High,closed,Lesson cancelled at short notice
+T-5125,2024-11-20 11:55,2025-06-03 12:00,Richardthompson@example.net,07700900686,Richard Thompson,reschedule,Low,closed,Class moved without notice
+T-5126,27 Oct 2025 13:55,20251126 15:30, aisha.fraser54@example.net ,447700900493,Aisha Fraser,lockers,P1,Resolved,Changing room not cleaned
+T-5127,11 Jun 2026 13:30,14/06/2026 12:00,Aisha.Fraser54@example.net,,Aisha Fraser,app login,2,resolved,Password reset email missing
+T-5128,24/06/2026 14:12,2026-06-25 15:00,aisha.fraser54@example.net,,  Aisha Fraser,billing issue,medium,Resolved,Direct debit amount wrong
+T-5129,01/08/2025 15:55,15/08/2025 16:55,catherine.moore1@example.com,,"MOORE, Catherine",Billing,P3,resolved,Charged twice for August
+T-5130,16/08/2025 17:41,20 May 2026 08:00,Catherine.Moore1@example.com,(07700) 900 234,Catherine Moore,Payment,,closed,Charged twice for August
+T-5131,2025-12-30 18:20,11/05/2026 15:30,connor_clarke61@example.com,+44 (0)7700 900717,"CLARKE, Connor",Timetable,P2,resolved,Class moved without notice
+T-5132,2026-01-20 12:30,26/01/2026 15:12,connor_clarke61@example.com,,Connor Clarke,reschedule,high,resolved,Can't move my January slot
+T-5133,2026-02-16 11:20,2026-09-27 17:41,connor_clarke61@example.com,07700 900717,"CLARKE, Connor",Instructor,2,Resolved,Instructor late
+T-5134,09/08/2026 16:00,2026-11-13 18:41,SOPHIE_WALKER3@EXAMPLE.NET,,Sophie Walker,app login,Normal,closed,Password reset email missing
+T-5135,27/02/2024 12:00,01 Mar 2024 08:00,BENJAMIN_SCOTT30@EXAMPLE.ORG,,"SCOTT, Benjamin",charged twice,Normal,Closed - fixed,Charged twice for February
+T-5136,31/03/2024 10:05,05/04/2024 16:55,benjamin_scott30@example.org,,Benjamin Scott,cold pool,medium,done,Pool too cold on Sunday
+T-5137,2024-09-25 09:30,26/09/2024 16:12,BENJAMIN_SCOTT30@EXAMPLE.ORG,,Benjamin Scott,cold pool,high,resolved,Car park full again
+T-5138,12 Jun 2024 13:00,2024-06-16 16:55,,,Christopher Lewis,charged twice,,Resolved,Refund not received
+T-5139,09/07/2025 14:30,11 Jul 2025 12:00,clewis49@example.org,,  Christopher Lewis,Instructor,P1,resolved,Instructor late
+T-5140,05/09/2025 13:41,15/02/2026 19:30,clewis49@example.org,,"LEWIS, Christopher",teacher feedback,P3,resolved,Feedback on instructor
+T-5141,2024-10-23 15:00,20/11/2024 16:12,wallen67@example.com,,William Allen,Refund request,Normal,done,Direct debit amount wrong
+T-5142,2025-08-18 10:30,13/02/2026 10:30,Joseph_Roberts69@example.com,+44 (0)7700 900315,joseph roberts,Billing,2,resolved,Refund not received
+T-5143,2025-03-15 17:55,11 Oct 2025 17:12,eleanorharris@example.org,,Eleanor Harris,cold pool,High,closed,Changing room not cleaned
+T-5144,13 May 2025 11:41,18-05-2025 09:20,eleanorharris@example.org,,Eleanor Harris,Refund request,,resolved,Direct debit amount wrong
+T-5145,2025-05-26 08:05,27/05/2025 12:00,eleanorharris@example.org,,Eleanor Harris,app login,2,Resolved,Can't log in to the app
+T-5146,2025-04-24 18:41,01-05-2025 11:30,,,Callum Begum,billing issue,high,Resolved,Refund not received
+T-5147,20240911 16:05,27 Apr 2025 13:55,,,"WALKER, Zara",Booking app,medium,Closed - fixed,Password reset email missing
+T-5148,20/06/2024 08:20,20240626 11:41,WILLIAM_WOOD98@EXAMPLE.NET,,William Wood,cold pool,2,Closed - fixed,Changing room not cleaned
+T-5149,06 Sep 2024 12:41,11/09/2024 15:20,WILLIAM_WOOD98@EXAMPLE.NET,,William Wood,billing issue,Normal,closed,Refund not received
+T-5150,2024-12-14 18:55,08/01/2025 16:12,william_wood98@example.net,,William Wood,billing issue,2,Closed - fixed,Direct debit amount wrong
+T-5151,05/06/2024 13:30,01-07-2024 14:41,samuel.young56@example.com,,Samuel Young,app login,,closed,Can't log in to the app
+T-5152,01 Sep 2024 10:05,,islaroberts@example.com,(07700) 900 907,Isla Roberts,Pool temp,,open ,Car park full again
+T-5153,2024-12-02 18:55,2025-04-11 12:05,Islaroberts@example.com,,"ROBERTS, Isla",charged twice,high,Resolved,Refund not received
+T-5154,2025-03-23 18:55,29/03/2025 09:41,ISLAROBERTS@EXAMPLE.COM,,"ROBERTS, Isla",Timetable,P1,Closed - fixed,Class moved without notice
+T-5155,2024-06-22 18:55,2025-03-09 12:30,Oscar_Young70@example.com,,Oscar Young,Parking,,done,Car park full again
+T-5156,16-09-2025 16:05,,jmitchell81@example.com,+44 7700 900443,"MITCHELL, James",Booking,P2,Open,Lesson cancelled at short notice
+T-5157,2025-10-30 08:20,2026-04-04 17:12,jmitchell81@example.com,07700 900443,james mitchell,Payment,High,closed,Refund not received
+T-5158,"Feb 27, 2025 09:20",2025-03-05 14:20,rwalker1@example.org,07700 900207,Rebecca Walker,app login,Normal,done,Password reset email missing
+T-5159,2024-12-31 09:05,20250102 14:00,wfraser66@example.org,+44 7700 900851,William Fraser,Lesson cancellation,P2,Resolved,Lesson cancelled at short notice
+T-5160,17 Jul 2025 09:55,2025-07-18 14:41,Abigailmitchell@example.net,01632960362,"MITCHELL, Abigail",billing issue,,done,Direct debit amount wrong
+T-5161,19-06-2026 10:05,2026-06-21 14:20,,,priya lewis,Pool temp,2,resolved,Changing room not cleaned
+T-5162,21/02/2026 08:12,2026-02-25 14:41,,,  Megan Collins,Booking app,P1,closed,Can't log in to the app
+T-5163,2024-09-23 19:05,2024-09-26 14:41,,07700-900469,Elizabeth Cook,Lesson cancellation,Normal,closed,Can't move my September slot
+T-5164,2024-11-16 18:41,12 Aug 2025 15:41,elizabeth_cook34@example.net,,elizabeth cook,slot change,P1,resolved,Can't move my November slot
+T-5165,30/12/2024 08:00,2025-01-22 18:30,Elizabeth_Cook34@example.net,07700 900469,  Elizabeth Cook,password reset,Normal,Closed - fixed,Can't log in to the app
+T-5166,25/01/2025 18:12,,elizabeth_cook34@example.net,07700900469,Elizabeth Cook,Booking,P3,Open,Class moved without notice
+T-5167,20260617 14:12,2026-06-20 12:00,rclark54@example.org,07700900501,Richard Clark,Changing rooms,P2,done,Car park full again
+T-5168,18 Jun 2025 15:30,02/07/2025 11:12,zaracollins@example.net,07700 900266,Zara Collins,Refund request,high,done,Refund not received
+T-5169,20240918 19:05,2024-10-01 14:20,rebecca_cooper57@example.org,,Rebecca Cooper,charged twice,Normal,Closed - fixed,Charged twice for September
+T-5170,"Oct 05, 2025 17:30",20/01/2026 18:20,AHALL9@EXAMPLE.NET,+44 7700 900827,Aisha Hall,Refund request,P3,Closed - fixed,Direct debit amount wrong
+T-5171,2024-08-22 10:41,26/08/2024 13:55,Rebecca_Robinson91@example.org,07700 900444,"ROBINSON, Rebecca",lockers,2,resolved,Pool too cold on Thursday
+T-5172,06/09/2024 15:30,28/09/2024 10:20,rebecca_robinson91@example.org,,Rebecca Robinson,charged twice,2,Closed - fixed,Direct debit amount wrong
+T-5173,20/02/2025 09:05,21 Feb 2025 18:41,rebecca_robinson91@example.org,,Rebecca Robinson,slot change,medium,resolved,Class moved without notice
+T-5174,24 Jan 2026 16:20,27/03/2026 16:12,rebecca_robinson91@example.org,+44 7700 900444,Rebecca Robinson,charged twice,P3,closed,Direct debit amount wrong
+T-5175,12/06/2025 09:12,2026-02-24 18:05,imogen.wood29@example.net,,Imogen Wood,password reset,High,Closed - fixed,App shows wrong balance
+T-5176,"Aug 12, 2025 12:00",,IMOGEN.WOOD29@EXAMPLE.NET,,Imogen Wood,reschedule,Normal,OPEN - awaiting reply,Lesson cancelled at short notice
+T-5177,09/03/2025 19:00,29/03/2025 09:55,ROBERTNOWAK@EXAMPLE.ORG,,robert nowak,teacher feedback,high,resolved,Feedback on instructor
+T-5178,25/12/2025 14:41,31/12/2025 17:30,Fatima.Harrison10@example.org,,Fatima Harrison,charged twice,High,Closed - fixed,Direct debit amount wrong
+T-5179,2026-01-30 09:00,2026-09-09 19:30,FATIMA.HARRISON10@EXAMPLE.ORG,07700900324,  Fatima Harrison,teacher feedback,medium,Resolved,Child not moved up a level
+T-5180,20/09/2026 08:00,2026-10-11 14:55,Meibell@example.net,,Mei Bell,Booking app,medium,closed,Can't log in to the app
+T-5181,2025-09-29 14:05,03-12-2025 15:41,hannah_robinson9@example.com,,Hannah Robinson,Changing rooms,Low,done,Changing room not cleaned
+T-5182,11/11/2025 10:12,2025-11-15 10:05,Hannah_Robinson9@example.com,,Hannah Robinson,Website,High,resolved,Password reset email missing
+T-5183,26/10/2025 16:55,15 Aug 2026 18:12,Rubyparker@example.org,,Ruby Parker,Billing,medium,Resolved,Refund not received
+T-5184,03-09-2025 10:20,04/09/2025 17:41,mnowak80@example.net,,"NOWAK, Michael",Coach,2,Resolved,Child not moved up a level
+T-5185,2025-09-24 16:20,20251009 08:12,MNOWAK80@EXAMPLE.NET,,Michael Nowak,Billing,Normal,done,Charged twice for September
+T-5186,2025-10-11 13:41,2026-02-15 17:55,michael.allen81@example.net,,Michael Allen,Lesson cancellation,Low,resolved,Lesson cancelled at short notice
+T-5187,25/11/2024 19:41,20/12/2024 19:30, zara_hughes83@example.net ,+44 (0)7700 900463,Zara Hughes,Booking,Low,resolved,Class moved without notice
+T-5188,22-03-2026 18:55,,Cbell97@example.org,07700900745,Callum Bell,Parking,P1,open ,Car park full again
+T-5189,2024-04-02 17:41,09/04/2024 12:05,Siobhanbell535@example.net,,Siobhan Bell,Changing rooms,Low,Closed - fixed,Car park full again
+T-5190,2024-06-05 14:00,02/07/2024 16:41,Siobhanbell535@example.net,,Siobhan Bell,Payment,,closed,Refund not received
+T-5191,27/05/2025 16:30,2025-10-10 08:55,thomashill@example.org,,"HILL, Thomas",Booking,P1,closed,Lesson cancelled at short notice
+T-5192,21/11/2025 11:05,"Nov 23, 2025 18:12",isla.mitchell83@example.org,,Isla Mitchell,Refund request,P2,Closed - fixed,Refund not received
+T-5193,04/01/2026 15:12,10/01/2026 15:05,ISLA.MITCHELL83@EXAMPLE.ORG,,Isla Mitchell,billing issue,,done,Direct debit amount wrong
+T-5194,2026-03-01 15:41,03-03-2026 18:05,Isla.Mitchell83@example.org,,Isla Mitchell,charged twice,High,resolved,Refund not received
+T-5195,2024-11-09 18:30,12/11/2024 12:30,aishaprice@example.net,,Aisha Price,Instructor,P3,Closed - fixed,Instructor late
+T-5196,2024-11-23 13:55,,aishaprice@example.net,+44 1632 960671,"PRICE, Aisha",lockers,High,Open,Changing room not cleaned
+T-5197,2025-06-21 12:12,17 Jul 2025 17:05,zscott14@example.org,,zara scott,Timetable,high,closed,Can't move my June slot
+T-5198,13-02-2026 15:12,20/02/2026 11:55,zscott14@example.org,07700900098,Zara Scott,Booking,2,Resolved,Class moved without notice
+T-5199,"Nov 08, 2026 14:05","Nov 10, 2026 17:41", zscott14@example.org ,,Zara Scott,Parking,P3,Closed - fixed,Changing room not cleaned
+T-5200,09/07/2025 12:55,26/07/2025 17:00,rhys_white98@example.org,,Rhys White,Lesson cancellation,2,Resolved,Lesson cancelled at short notice
+T-5201,2026-10-23 14:30,"Oct 30, 2026 14:41", kwame.thomas24@example.net ,,Kwame Thomas,billing issue,2,Closed - fixed,Direct debit amount wrong
+T-5202,25/02/2026 16:05,2026-03-03 16:55,amelia_patel67@example.net,(07700) 900 963,Amelia Patel,teacher feedback,P2,done,Child not moved up a level
+T-5203,22 Sep 2026 12:41,2026-09-25 09:55,amelia_patel67@example.net,,amelia patel,Instructor,high,Resolved,Child not moved up a level
+T-5204,2025-07-07 16:12,"Nov 16, 2025 09:20",grace.parker96@example.org,,Grace Parker,Website,P3,resolved,Password reset email missing
+T-5205,22 Jul 2025 12:30,25/09/2025 14:30,grace.parker96@example.org,,Grace Parker,Coach,Low,resolved,Instructor late
+T-5206,2026-07-25 10:41,,Benjamin_Morris9@example.org,,benjamin morris,Payment,medium,open ,Charged twice for July
+T-5207,"Mar 19, 2024 15:30",2024-03-24 11:00,Rbaker18@example.com,,Richard Baker,billing issue,medium,Resolved,Refund not received
+T-5208,2024-07-23 08:05,26/07/2024 14:00,,,"BAKER, Richard",Timetable,high,Resolved,Lesson cancelled at short notice
+T-5209,2025-09-28 16:20,02/10/2025 15:00,thall99@example.org,07700 900559,Tomasz Hall,Coach,High,Closed - fixed,Instructor late
+T-5210,22-08-2024 16:00,28 Aug 2024 18:00,freya_thompson75@example.net,,Freya Thompson,Lesson cancellation,Normal,done,Class moved without notice
+T-5211,27/08/2024 14:41,2025-03-06 08:05,FREYA_THOMPSON75@EXAMPLE.NET,,Freya Thompson,charged twice,medium,Resolved,Refund not received
+T-5212,2026-11-06 16:55,,,,"OKAFOR, Catherine",app login,Normal,OPEN - awaiting reply,Can't log in to the app
+T-5213,30/06/2026 13:12,02-07-2026 12:12,NICHOLASHARRIS@EXAMPLE.COM,,Nicholas Harris,cold pool,High,Resolved,Changing room not cleaned
+T-5214,13-07-2026 15:20,20260715 13:41,nicholasharris@example.com,07700 900045,  Nicholas Harris,Lesson cancellation,high,resolved,Can't move my July slot
+T-5215,15/01/2025 09:20,2025-01-16 18:30,ssingh40@example.com,,Siobhan Singh,slot change,P3,Closed - fixed,Lesson cancelled at short notice
+T-5216,17 Sep 2026 15:12,,Ethompson66@example.com,07700900796,eleanor thompson,Lesson cancellation,high,OPEN - awaiting reply,Class moved without notice
+T-5217,19/10/2024 17:20,12/05/2025 14:00,Kwameallen@example.org,,Kwame Allen,Pool temp,2,closed,Changing room not cleaned
+T-5218,2026-01-30 19:41,2026-02-04 16:00,cyoung4@example.net,,Christopher Young,Changing rooms,2,resolved,Changing room not cleaned
+T-5219,06 Jun 2026 10:12,2026-06-15 08:55,cyoung4@example.net,,Christopher Young,Booking,P2,done,Class moved without notice
+T-5220,20260716 11:12,21 Jul 2026 13:05,cyoung4@example.net,(07700) 900 684,Christopher Young,lockers,Low,resolved,Changing room not cleaned
+T-5221,27/08/2026 18:00,30 Aug 2026 15:12,cyoung4@example.net,,"YOUNG, Christopher",app login,high,done,Password reset email missing
+T-5222,2026-10-01 17:05,,cyoung4@example.net,,Christopher Young,Website,high,open ,App shows wrong balance
+T-5223,2026-10-30 19:20,,cyoung4@example.net,,Christopher Young,billing issue,P2,OPEN - awaiting reply,Refund not received
+T-5224,05/05/2024 13:20,2024-05-11 09:00,imogen_patel24@example.org,,Imogen Patel,Coach,high,closed,Instructor late
+T-5225,2024-08-13 09:55,19/08/2024 19:30,IMOGEN_PATEL24@EXAMPLE.ORG,07700 900775,Imogen Patel,slot change,2,closed,Lesson cancelled at short notice
+T-5226,2024-08-25 19:12,2024-08-27 18:41,Imogen_Patel24@example.org,,  Imogen Patel,charged twice,,Resolved,Direct debit amount wrong
+T-5227,01/10/2024 15:12,2024-10-03 13:41,IMOGEN_PATEL24@EXAMPLE.ORG,,Imogen Patel,lockers,High,resolved,Car park full again
+T-5228,2025-04-20 09:12,27 Apr 2025 14:12,imogen_patel24@example.org,07700 900775,Imogen Patel,Parking,P3,closed,Car park full again
+T-5229,04 May 2025 14:00,25 Aug 2025 10:00,imogen_patel24@example.org,,Imogen Patel,app login,Low,closed,Password reset email missing
+T-5230,2025-05-10 19:05,13-05-2025 12:20, imogen_patel24@example.org ,,Imogen Patel,Booking,P3,Closed - fixed,Lesson cancelled at short notice
+T-5231,26/05/2025 08:41,02/06/2025 19:20,Imogen_Patel24@example.org,,imogen patel,Parking,medium,Closed - fixed,Changing room not cleaned
+T-5232,2025-01-26 10:30,"Jul 29, 2025 09:20",fatima.davies7@example.net,,Fatima Davies,reschedule,medium,done,Can't move my January slot
+T-5233,11/06/2025 12:41,14 Oct 2025 11:00,michaelkhan@example.com,,"KHAN, Michael",billing issue,2,done,Charged twice for June
+T-5234,25/07/2025 18:55,06/08/2025 13:05,anyawilliams@example.org,07700 900158,anya williams,slot change,P2,closed,Class moved without notice
+T-5235,2024-10-04 12:20,20241010 10:12,ethanwood@example.net,+44 7700 900005,Ethan Wood,reschedule,Low,closed,Can't move my October slot
+T-5236,26 Oct 2025 19:41,21/07/2026 17:41,Ethanwood@example.net,,Ethan Wood,Lesson cancellation,,done,Class moved without notice
+T-5237,20/05/2026 11:12,2026-05-21 14:20,Vcampbell1@example.org,,Victoria Campbell,reschedule,medium,done,Class moved without notice
+T-5238,2026-10-22 11:30,26/10/2026 18:00,Vcampbell1@example.org,+44 (0)1632 960129,Victoria Campbell,slot change,2,closed,Class moved without notice
+T-5239,"May 03, 2025 09:00",30 Sep 2025 11:05,CALLUM_GREEN48@EXAMPLE.ORG,07700900597,Callum Green,Billing,High,Resolved,Refund not received
+T-5240,"Jun 27, 2025 10:05",2025-07-02 12:55,Callum_Green48@example.org,07700 900597,Callum Green,slot change,2,closed,Can't move my June slot
+T-5241,2025-12-20 10:12,2026-01-07 12:41,,,Tomasz Moore,Billing,Low,done,Direct debit amount wrong
+T-5242,2024-09-15 14:41,2024-09-22 15:55,TBEGUM92@EXAMPLE.ORG,07700-900706,Thomas Begum,Parking,medium,Resolved,Pool too cold on Sunday
+T-5243,2025-01-18 19:12,2025-02-13 13:05,Tbegum92@example.org,07700 900706,Thomas Begum,password reset,,Closed - fixed,Can't log in to the app
+T-5244,2024-08-19 10:00,2024-08-29 16:12,,,Catherine White,Lesson cancellation,Normal,done,Lesson cancelled at short notice
+T-5245,"May 03, 2025 15:12",2025-09-13 10:55,ALEXANDER.WILSON63@EXAMPLE.COM,,Alexander Wilson,billing issue,High,done,Refund not received
+T-5246,2026-09-01 15:20,05/09/2026 08:30,Rebecca.Davis42@example.com,,Rebecca Davis,Payment,2,Closed - fixed,Refund not received
+T-5247,20261029 16:20,,Rebecca.Davis42@example.com,,Rebecca Davis,Payment,P1,open ,Charged twice for October
+T-5248,"Jun 05, 2025 17:30",2025-06-08 19:20,samuel_mitchell90@example.org,,Samuel Mitchell,Refund request,P1,Resolved,Direct debit amount wrong
+T-5249,02/08/2025 10:41,2025-08-29 18:20,samuel_mitchell90@example.org,+44 (0)7700 900163,Samuel Mitchell,password reset,,closed,App shows wrong balance
+T-5250,26/12/2025 13:05,2026-02-13 12:00,Samuel_Mitchell90@example.org,+44 7700 900163,Samuel Mitchell,Booking,P2,done,Lesson cancelled at short notice
+T-5251,2025-12-23 12:05,24/12/2025 17:55,victoria_collins36@example.com,,Victoria Collins,slot change,P3,done,Can't move my December slot
+T-5252,23 Feb 2025 11:55,02 Mar 2025 19:20,lturner59@example.org,,Leo Turner,Booking app,medium,done,App shows wrong balance
+T-5253,2025-03-22 11:41,2025-03-27 17:55,stephanie_hill86@example.net,,Stephanie Hill,reschedule,2,done,Class moved without notice
+T-5254,2026-05-19 16:12,2026-06-04 17:55,STEPHANIE_HILL86@EXAMPLE.NET,07700900804,Stephanie Hill,billing issue,high,Closed - fixed,Charged twice for May
+T-5255,2026-06-01 19:20,2026-08-26 19:41,stephanie_hill86@example.net,,Stephanie Hill,slot change,P2,resolved,Lesson cancelled at short notice
+T-5256,21/03/2025 09:30,2025-04-06 14:05,Meganshaw484@example.com,,  Megan Shaw,teacher feedback,Low,Resolved,Feedback on instructor
+T-5257,2025-04-02 13:00,02-05-2025 16:05,MEGANSHAW484@EXAMPLE.COM,07700900532,  Megan Shaw,Payment,medium,Resolved,Direct debit amount wrong
+T-5258,"Sep 24, 2024 14:05",2025-06-19 13:05,thall50@example.org,,Thomas Hall,Booking app,medium,Resolved,Can't log in to the app
+T-5259,2025-12-16 13:41,20251217 15:20,leo.okafor55@example.org,,Leo Okafor,Refund request,P3,resolved,Charged twice for December
+T-5260,20260413 15:20,18-04-2026 13:55,leo.okafor55@example.org,,Leo Okafor,Parking,High,Closed - fixed,Pool too cold on Monday
+T-5261,2026-11-17 16:20,2026-11-23 15:12,noah.baker80@example.net,,Noah Baker,slot change,P1,closed,Lesson cancelled at short notice
+T-5262,21 May 2026 19:12,,arichardson39@example.org,07700 900398,Abigail Richardson,Website,P2,pending,Can't log in to the app
+T-5263,2026-02-01 08:12,2026-02-02 08:30,alexander.khan64@example.net,+44 (0)7700 900075,Alexander Khan,billing issue,Low,done,Charged twice for February
+T-5264,2026-04-27 12:41,2026-04-30 15:20,alexander.khan64@example.net,(07700) 900 075,Alexander Khan,reschedule,,resolved,Class moved without notice
+T-5265,2024-03-09 13:00,02-04-2024 11:12,james_shaw32@example.net,,  James Shaw,billing issue,P2,closed,Refund not received
+T-5266,"May 08, 2025 12:12",14/05/2025 08:20,aedwards15@example.net,+44 (0)7700 900026,Andrew Edwards,Parking,High,closed,Changing room not cleaned
+T-5267,14/05/2025 09:00,2025-05-17 09:20,Aedwards15@example.net,+44 7700 900026,Andrew Edwards,Payment,High,Closed - fixed,Refund not received
+T-5268,2025-06-19 11:41,2025-06-26 13:05,AEDWARDS15@EXAMPLE.NET,07700 900026,Andrew Edwards,charged twice,medium,resolved,Charged twice for June
+T-5269,02 Apr 2026 12:41,"Apr 05, 2026 16:05",imogencampbell@example.net,,Imogen Campbell,cold pool,2,Closed - fixed,Pool too cold on Thursday
+T-5270,07/04/2026 13:00,, imogencampbell@example.net ,07700900943,Imogen Campbell,Refund request,High,In progress,Refund not received
+T-5271,30/04/2025 12:41,06/05/2025 12:41,,447700900487,Thomas Collins,Parking,Low,Closed - fixed,Changing room not cleaned
+T-5272,20251030 14:55,2025-11-03 15:12,thomas.collins35@example.com,(07700) 900 487,Thomas Collins,Instructor,high,Closed - fixed,Child not moved up a level
+T-5273,2024-08-16 16:20,23/08/2024 18:41,YUSUF.COLLINS52@EXAMPLE.NET,07700-900335,Yusuf Collins,Booking,Normal,Closed - fixed,Lesson cancelled at short notice
+T-5274,2026-03-10 19:30,2026-03-14 18:20,Niamh_Evans23@example.com,,Niamh Evans,charged twice,,Resolved,Charged twice for March
+T-5275,17/05/2026 09:55,2026-05-19 19:00,NIAMH_EVANS23@EXAMPLE.COM,01632960795,Niamh Evans,cold pool,P3,Resolved,Changing room not cleaned
+T-5276,2026-09-05 08:05,2026-09-07 09:00,niamh_evans23@example.com,,niamh evans,Timetable,2,done,Can't move my September slot
+T-5277,20260427 08:12,2026-05-03 13:00,rmoore37@example.org,,Robert Moore,slot change,High,closed,Class moved without notice
+T-5278,11 Mar 2025 13:12,2025-03-13 18:12,KWILLIAMS90@EXAMPLE.NET,+44 1632 960386,katherine williams,app login,P3,Resolved,Can't log in to the app
+T-5279,2025-06-22 17:55,29/06/2025 08:00,kwilliams90@example.net,+44 1632 960386,Katherine Williams,reschedule,high,Closed - fixed,Lesson cancelled at short notice
+T-5280,20250707 17:20,2026-03-29 08:00,kwilliams90@example.net,,Katherine Williams,Instructor,P3,closed,Instructor late
+T-5281,2024-08-21 15:41,30/12/2024 10:55,yusuf.taylor21@example.com,,"TAYLOR, Yusuf",reschedule,High,closed,Class moved without notice
+T-5282,17/09/2024 19:20,10/03/2025 19:41,fatima.shaw83@example.org,07700 900174,Fatima Shaw,Timetable,medium,closed,Class moved without notice
+T-5283,08/04/2026 08:41,11/04/2026 08:12,smorgan55@example.org,,Stephanie Morgan,billing issue,,done,Refund not received
+T-5284,18 Jun 2026 12:20,05 Jul 2026 16:41,smorgan55@example.org,,stephanie morgan,app login,2,Resolved,Password reset email missing
+T-5285,30/01/2026 14:20,2026-01-31 10:05,scampbell83@example.com,,Siobhan Campbell,Billing,Low,closed,Refund not received
+T-5286,26/11/2025 10:00,,matthew.hall5@example.com,,Matthew Hall,Booking,P3,pending,Lesson cancelled at short notice
+T-5287,10/02/2026 09:00,2026-02-21 19:05,alexander.walker53@example.net,,Alexander Walker,app login,P1,Closed - fixed,App shows wrong balance
+T-5288,05-06-2026 18:12,,Alexander.Walker53@example.net,07700900766,Alexander Walker,Instructor,Normal,OPEN - awaiting reply,Feedback on instructor
+T-5289,02/06/2024 10:41,2024-06-07 11:41,benjaminwilliams@example.org,,Benjamin Williams,Website,P2,Resolved,App shows wrong balance
+T-5290,2025-04-27 14:05,2025-05-01 19:30,Benjaminwilliams@example.org,07700900238,Benjamin Williams,charged twice,High,resolved,Refund not received
+T-5291,20251115 16:12,25 Mar 2026 15:55,margaret.edwards51@example.net,,Margaret Edwards,Website,,done,App shows wrong balance
+T-5292,2026-08-21 16:00,22/08/2026 17:00,Oscarking@example.com,,Oscar King,Instructor,,done,Feedback on instructor
+T-5293,2025-10-13 16:30,01/11/2025 11:55,Anya_Walker4@example.com,07700-900920,Anya Walker,Lesson cancellation,,Resolved,Can't move my October slot
+T-5294,20240511 14:41,2024-08-31 08:30,freyagreen@example.org,,Freya Green,Parking,Low,done,Changing room not cleaned
+T-5295,12 Jan 2026 08:41,05/02/2026 11:12,,,Michael Hughes,slot change,P1,Resolved,Class moved without notice
+T-5296,20260302 15:00,28/09/2026 08:20, michael.hughes9@example.net ,,Michael Hughes,billing issue,high,closed,Refund not received
+T-5297,26/03/2026 17:12,,joseph_williams37@example.com,,"WILLIAMS, Joseph",Instructor,,pending,Instructor late
+T-5298,22/05/2024 19:05,2024-06-12 12:41,Ckelly30@example.org,,"KELLY, Chloe",billing issue,P2,Closed - fixed,Charged twice for May
+T-5299,20/04/2025 09:41,20250517 08:20,ckelly30@example.org,+44 7700 900046,Chloe Kelly,slot change,,Closed - fixed,Lesson cancelled at short notice
+T-5300,13/11/2025 13:41,19/11/2025 11:41,,,Elizabeth Jones,Coach,P2,done,Feedback on instructor
+T-5301,25/12/2025 12:55,2025-12-31 13:20,ELIZABETH.JONES45@EXAMPLE.NET,,Elizabeth Jones,Billing,,done,Charged twice for December
+T-5302,11/01/2026 09:41,18/01/2026 16:12,ELIZABETH.JONES45@EXAMPLE.NET,07700 900557,Elizabeth Jones,Booking,high,done,Class moved without notice
+T-5303,08/08/2025 13:05,2025-08-12 14:41,,,Elizabeth Evans,billing issue,2,Resolved,Charged twice for August
+T-5304,2025-11-15 11:30,10/07/2026 13:20,elizabeth_evans16@example.org,,  Elizabeth Evans,Refund request,P1,Resolved,Charged twice for November
+T-5305,"Aug 07, 2025 16:55",09/08/2025 11:12,tomasz.lee36@example.org,,"LEE, Tomasz",lockers,High,Resolved,Changing room not cleaned
+T-5306,2025-12-10 18:20,20251217 14:55,tomasz.lee36@example.org,,Tomasz Lee,reschedule,High,Closed - fixed,Class moved without notice
+T-5307,20250816 12:30,2025-08-26 10:05,thomas.martin1@example.net,,Thomas Martin,reschedule,P3,closed,Can't move my August slot
+T-5308,20/07/2025 18:41,24/07/2025 15:05,ALEXANDER_CAMPBELL77@EXAMPLE.NET,01632960129,Alexander Campbell,billing issue,Low,done,Refund not received
+T-5309,2025-10-31 13:05,2025-11-12 09:05,noah.wilson97@example.net,07700 900891,"WILSON, Noah",Payment,Normal,closed,Refund not received
+T-5310,13/12/2025 15:05,2025-12-21 09:05,stephanielewis@example.net,07700 900742,Stephanie Lewis,reschedule,P1,Closed - fixed,Class moved without notice
+T-5311,24/05/2025 14:30,"May 31, 2025 15:05",MOHAMMEDCOLLINS@EXAMPLE.COM,,Mohammed Collins,Coach,Low,closed,Feedback on instructor
+T-5312,12 Jul 2025 08:00,2025-07-28 12:12,mohammedcollins@example.com,,Mohammed Collins,Instructor,medium,resolved,Child not moved up a level
+T-5313,"Nov 15, 2025 12:00",2025-12-01 09:05,Mohammedcollins@example.com,+44 7700 900542,Mohammed Collins,Timetable,High,Resolved,Can't move my November slot
+T-5314,"Dec 02, 2025 18:41",2026-06-27 13:41,mohammedcollins@example.com,,Mohammed Collins,Booking app,P2,Resolved,App shows wrong balance
+T-5315,2025-03-08 14:55,19/04/2025 15:41,hannah_walker35@example.net,+44 (0)7700 900223,Hannah Walker,billing issue,P3,closed,Direct debit amount wrong
+T-5316,2025-03-28 18:41,19/04/2025 15:41,hannah_walker35@example.net,+44 7700 900223,Hannah Walker,lockers,High,Closed - fixed,Pool too cold on Friday
+T-5317,2025-05-11 08:20,18-05-2025 13:30,hannah_walker35@example.net,07700-900223,  Hannah Walker,slot change,High,Closed - fixed,Lesson cancelled at short notice
+T-5318,31/05/2025 19:05,20250607 10:55,megan.williams22@example.com,+44 (0)7700 900529,Megan Williams,teacher feedback,Low,Closed - fixed,Child not moved up a level
+T-5319,2025-06-12 16:30,2025-06-17 11:12,,,Megan Williams,Instructor,high,Resolved,Feedback on instructor
+T-5320,21/01/2026 10:12,15/02/2026 16:05,kwame.bell31@example.org,,  Kwame Bell,charged twice,P1,Resolved,Direct debit amount wrong
+T-5321,01/11/2025 16:05,"Nov 22, 2025 15:30", priyaclarke@example.net ,+44 7700 900164,Priya Clarke,Pool temp,P1,Resolved,Pool too cold on Saturday
+T-5322,29/09/2024 13:05,2024-10-03 16:05,robert.phillips53@example.org,,robert phillips,cold pool,P3,closed,Car park full again
+T-5323,04/01/2025 10:20,2025-01-08 11:20,Robert.Phillips53@example.org,,Robert Phillips,slot change,high,resolved,Lesson cancelled at short notice
+T-5324,2025-08-09 09:41,16 Aug 2025 11:30,ROBERT.PHILLIPS53@EXAMPLE.ORG,,Robert Phillips,Coach,Normal,resolved,Feedback on instructor
+T-5325,2025-10-21 08:41,"Oct 28, 2025 16:20",robert.phillips53@example.org,,Robert Phillips,slot change,,Closed - fixed,Lesson cancelled at short notice
+T-5326,2025-03-01 08:20,2025-03-02 08:30,harry_bailey40@example.net,+44 7700 900753,Harry Bailey,charged twice,Low,Closed - fixed,Charged twice for March
+T-5327,2025-04-26 08:55,10-05-2025 16:41,harry_bailey40@example.net,,Harry Bailey,teacher feedback,2,closed,Instructor late
+T-5328,2026-01-31 15:20,2026-02-12 14:55,Imogen_Clarke87@example.com,,Imogen Clarke,Payment,P1,closed,Charged twice for January
+T-5329,2024-08-07 14:20,30/08/2024 14:20,edward.nowak34@example.com,,Edward Nowak,lockers,medium,resolved,Car park full again
+T-5330,2025-09-30 08:41,19/10/2025 12:41,sdavis92@example.com,07700900392,sophie davis,charged twice,,Resolved,Refund not received
+T-5331,25/12/2025 19:12,17 Oct 2026 16:41,,,Sophie Davis,slot change,P1,closed,Lesson cancelled at short notice
+T-5332,04 Dec 2025 19:12,2026-04-09 14:41,James.Johnson85@example.com,,James Johnson,teacher feedback,P3,closed,Feedback on instructor
+T-5333,20/09/2026 10:20,2026-09-22 14:55,gjames11@example.org,,Grace James,Coach,Low,Closed - fixed,Child not moved up a level
+T-5334,2024-05-30 17:20,04-06-2024 09:00, megansingh@example.net ,+44 (0)7700 900352,"SINGH, Megan",Pool temp,Low,closed,Pool too cold on Thursday
+T-5335,2024-08-27 15:55,12 Sep 2024 10:55,MEGANSINGH@EXAMPLE.NET,,Megan Singh,charged twice,Normal,resolved,Charged twice for August
+T-5336,03-09-2024 13:20,2024-09-06 15:20,Megansingh@example.net,,Megan Singh,billing issue,Normal,resolved,Refund not received
+T-5337,12/09/2024 17:41,14/09/2024 08:41,MEGANSINGH@EXAMPLE.NET,,Megan Singh,password reset,P1,closed,Can't log in to the app
+T-5338,20261108 08:30,20261113 11:20,eleanor_king20@example.com,,Eleanor King,Timetable,2,Closed - fixed,Lesson cancelled at short notice
+T-5339,2026-04-05 18:12,11 Apr 2026 18:00,freya_watson35@example.net,,Freya Watson,teacher feedback,P1,closed,Child not moved up a level
+T-5340,2026-05-31 13:12,02/06/2026 19:05,Freya_Watson35@example.net,,Freya Watson,Lesson cancellation,high,resolved,Class moved without notice
+T-5341,04 Sep 2026 17:20,,freya_watson35@example.net,07700900269,"WATSON, Freya",cold pool,Normal,OPEN - awaiting reply,Pool too cold on Friday
+T-5342,2025-05-27 18:00,,aevans43@example.net,,Andrew Evans,Lesson cancellation,,In progress,Can't move my May slot
+T-5343,16/01/2026 08:20,20260518 11:20,Harry_Clark30@example.org,07700-900425,"CLARK, Harry",charged twice,Low,resolved,Refund not received
+T-5344,05/08/2024 09:05,06/08/2024 11:20,PKHAN83@EXAMPLE.ORG,,Priya Khan,billing issue,Low,closed,Refund not received
+T-5345,08/06/2025 18:41,22/12/2025 17:55,michael.thomas87@example.net,,Michael Thomas,Booking app,,Closed - fixed,App shows wrong balance
+T-5346,2025-01-24 10:12,2025-04-07 12:20,oscarjones@example.org,07700 900879,Oscar Jones,Pool temp,Normal,done,Car park full again
+T-5347,15 Oct 2026 16:30,2026-10-20 15:20,william.nowak75@example.org,,William Nowak,reschedule,Normal,Resolved,Can't move my October slot
+T-5348,13/10/2024 08:20,11/11/2024 14:05,siobhanward@example.com,,Siobhan Ward,Billing,P2,closed,Charged twice for October
+T-5349,04 Dec 2024 12:41,"Aug 18, 2025 08:05",siobhanward@example.com,+44 7700 900122,siobhan ward,Booking app,2,closed,App shows wrong balance
+T-5350,03/08/2024 13:05,09/08/2024 08:55,niamhsmith@example.com,+44 7700 900539,niamh smith,Booking,P1,closed,Lesson cancelled at short notice
+T-5351,2025-03-18 09:00,24/03/2025 17:30,niamhsmith@example.com,,niamh smith,Refund request,medium,resolved,Charged twice for March
+T-5352,07/12/2023 15:55,20231218 11:20,zaralee@example.org,,"LEE, Zara",reschedule,P1,done,Lesson cancelled at short notice
+T-5353,2025-06-30 14:05,20251202 19:20,Mohammed.Baker77@example.org,,Mohammed Baker,cold pool,P3,Resolved,Pool too cold on Monday
+T-5354,20250728 15:55,09-08-2025 15:30,Mohammed.Baker77@example.org,,mohammed baker,Timetable,Low,resolved,Can't move my July slot
+T-5355,22-05-2026 19:41,2026-05-29 12:20,robertwhite842@example.com,,Robert White,Payment,P1,Closed - fixed,Charged twice for May
+T-5356,2026-06-16 15:00,,,,Robert White,Timetable,Normal,open ,Lesson cancelled at short notice
+T-5357,06/10/2026 13:05,08-10-2026 19:30,,,"WHITE, Robert",Parking,Normal,done,Changing room not cleaned
+T-5358,12/07/2025 15:20,01-10-2025 08:41,stephanie.begum28@example.com,,Stephanie Begum,Refund request,Low,closed,Refund not received
+T-5359,2025-07-31 10:00,2025-10-29 08:41,stephanie.begum28@example.com,,Stephanie Begum,Booking,high,closed,Can't move my July slot
+T-5360,2026-03-09 19:41,2026-03-29 19:20,freyathomas@example.net,,freya thomas,Booking,High,resolved,Can't move my March slot
+T-5361,17/10/2026 11:05,,freyathomas@example.net,+44 (0)1632 960029,Freya Thomas,app login,Normal,Open,App shows wrong balance
+T-5362,2024-12-19 16:30,22 Dec 2024 12:12,Alexander.White64@example.com,,Alexander White,Changing rooms,Low,done,Changing room not cleaned
+T-5363,25/09/2025 09:30,14 Oct 2025 11:41, alexanderlewis@example.net ,,Alexander Lewis,Timetable,Normal,resolved,Can't move my September slot
+T-5364,15-10-2025 15:55,2025-11-28 09:55,alexanderlewis@example.net,07700 900221,Alexander Lewis,Booking app,P1,Closed - fixed,App shows wrong balance
+T-5365,03/01/2024 16:12,2024-01-17 11:30,WILLIAMLEE@EXAMPLE.COM,,William Lee,Booking,P3,resolved,Lesson cancelled at short notice
+T-5366,20240228 18:41,04-03-2024 17:20,williamlee@example.com,07700900112,William Lee,Payment,medium,resolved,Direct debit amount wrong
+T-5367,22/07/2025 19:30,2025-08-03 11:30,ravi_davies29@example.org,,Ravi Davies,Timetable,P2,Resolved,Lesson cancelled at short notice
+T-5368,2026-11-16 12:00,,tomaszevans@example.org,447700900696,Tomasz Evans,Billing,2,OPEN - awaiting reply,Direct debit amount wrong
+T-5369,2025-05-12 08:05,17/05/2025 10:55,Elizabethscott@example.com,07700900853,  Elizabeth Scott,Refund request,,Resolved,Refund not received
+T-5370,02 Dec 2025 11:20,18/07/2026 10:05,elizabethscott@example.com,+44 (0)7700 900853,Elizabeth Scott,cold pool,High,Closed - fixed,Pool too cold on Tuesday
+T-5371,24 Jan 2025 08:30,20250128 13:00,NTHOMAS66@EXAMPLE.COM,,Niamh Thomas,billing issue,P3,done,Charged twice for January
+T-5372,2025-09-19 11:12,2025-09-20 10:41,AJOHNSON3@EXAMPLE.ORG,,Abigail Johnson,password reset,high,resolved,Can't log in to the app
+T-5373,11-11-2025 19:55,, ajohnson3@example.org ,,Abigail Johnson,Refund request,2,open ,Refund not received
+T-5374,06/02/2026 13:41,27/02/2026 12:05,FREYAWILSON@EXAMPLE.COM,,Freya Wilson,charged twice,high,resolved,Direct debit amount wrong
+T-5375,17/06/2025 14:12,2025-08-08 16:00,sophiebrown@example.org,,Sophie Brown,Payment,high,done,Direct debit amount wrong
+T-5376,19/10/2025 17:20,22 Oct 2025 08:05,,447700900747,Robert Allen,Timetable,High,Resolved,Can't move my October slot
+T-5377,07/02/2026 10:12,14 Feb 2026 08:05,fatimawright@example.com,07700900061,Fatima Wright,Changing rooms,,resolved,Car park full again
+T-5378,22/05/2026 11:05,25 May 2026 10:41,,07700-900061,Fatima Wright,Pool temp,Low,done,Changing room not cleaned
+T-5379,30/05/2025 08:30,19/06/2025 10:30,richard_campbell25@example.org,,Richard Campbell,slot change,Low,Resolved,Can't move my May slot
+T-5380,18-07-2025 19:20,25 Jul 2025 08:20,,,Richard Campbell,Payment,,done,Direct debit amount wrong
+T-5381,05 Nov 2024 10:30,12/11/2024 09:41,thomas.ward14@example.org,,Thomas Ward,Booking app,medium,resolved,Password reset email missing
+T-5382,2025-12-31 09:30,05-01-2026 12:41,rhys_watson13@example.net,07700 900919,  Rhys Watson,Website,P1,closed,Can't log in to the app
+T-5383,15 Apr 2026 08:20,21/04/2026 15:30,Rhys_Watson13@example.net,,Rhys Watson,cold pool,Low,closed,Pool too cold on Wednesday
+T-5384,2026-04-27 08:41,,rhys_watson13@example.net,,Rhys Watson,Lesson cancellation,Low,In progress,Can't move my April slot
+T-5385,04/08/2026 14:30,,rhys_watson13@example.net,,Rhys Watson,Timetable,,Open,Class moved without notice
+T-5386,2023-12-22 08:30,21-01-2024 13:20,matthew_ward79@example.org,+44 7700 900956,Matthew Ward,Changing rooms,2,done,Pool too cold on Friday
+T-5387,2025-03-16 16:05,22 Mar 2025 19:41,ABIGAILHARRISON@EXAMPLE.COM,,Abigail Harrison,Instructor,High,done,Instructor late
+T-5388,2025-05-11 13:41,2025-05-24 10:55,ABIGAILHARRISON@EXAMPLE.COM,,Abigail Harrison,billing issue,Normal,Closed - fixed,Direct debit amount wrong
+T-5389,12/02/2026 10:12,03 Mar 2026 09:20,elizabeth.richardson13@example.com,07700 900910,"RICHARDSON, Elizabeth",teacher feedback,Low,resolved,Feedback on instructor
+T-5390,29 Mar 2026 16:12,20260606 08:20,,+44 7700 900910,  Elizabeth Richardson,Billing,P2,done,Charged twice for March
+T-5391,19/06/2026 11:00,2026-06-22 19:41,elizabeth.richardson13@example.com,+44 7700 900910,"RICHARDSON, Elizabeth",slot change,Low,Closed - fixed,Lesson cancelled at short notice
+T-5392,26/09/2026 19:20,2026-10-09 11:12,elizabeth.richardson13@example.com,07700900910,Elizabeth Richardson,Pool temp,,Closed - fixed,Car park full again
+T-5393,28/07/2024 14:05,2024-08-01 12:41,christopher.bennett28@example.com,,christopher bennett,Timetable,high,done,Lesson cancelled at short notice
+T-5394,26-08-2024 18:20,"Aug 31, 2024 09:55",CHRISTOPHER.BENNETT28@EXAMPLE.COM,,Christopher Bennett,Pool temp,high,Resolved,Changing room not cleaned
+T-5395,2024-09-09 13:30,2024-09-26 14:12,CHRISTOPHER.BENNETT28@EXAMPLE.COM,,Christopher Bennett,slot change,2,Resolved,Class moved without notice
+T-5396,08/10/2024 17:41,29/10/2024 14:20,christopher.bennett28@example.com,01632 960393,Christopher Bennett,app login,medium,closed,Can't log in to the app
+T-5397,18/11/2025 09:12,25/04/2026 11:05,CMITCHELL25@EXAMPLE.NET,,Callum Mitchell,Refund request,2,done,Refund not received
+T-5398,2026-03-29 14:12,02-04-2026 13:00,Williammurphy@example.net,07700 900165,William Murphy,reschedule,P1,done,Class moved without notice
+T-5399,2025-04-16 11:00,,,,Christopher Campbell,app login,high,OPEN - awaiting reply,Can't log in to the app
+T-5400,12/04/2025 15:30,2025-07-03 19:12,siobhanhughes@example.net,+44 7700 900262,Siobhan Hughes,Payment,high,closed,Charged twice for April
+T-5401,2025-01-02 10:05,2025-01-30 17:20,abigailshaw773@example.net,,Abigail Shaw,reschedule,,resolved,Can't move my January slot
+T-5402,26/04/2025 14:05,20250521 15:12,Abigailshaw773@example.net,07700 900979,Abigail Shaw,Pool temp,Low,Closed - fixed,Car park full again
+T-5403,2025-05-15 09:55,2025-08-05 19:41,VICTORIAJOHNSON@EXAMPLE.ORG,07700-900754,Victoria Johnson,Changing rooms,high,done,Car park full again
+T-5404,20251222 11:05,,Kwamemartin@example.com,,  Kwame Martin,password reset,P1,Open,App shows wrong balance
+T-5405,"May 16, 2025 14:20",2025-05-18 12:05,jwright96@example.net,,joseph wright,cold pool,high,resolved,Car park full again
+T-5406,06 Aug 2025 16:20,09-08-2025 18:00,jwright96@example.net,07700900015,Joseph Wright,Payment,2,resolved,Refund not received
+T-5407,2026-01-07 19:05,2026-09-28 18:20,jwright96@example.net,,Joseph Wright,Lesson cancellation,Low,Closed - fixed,Class moved without notice
+T-5408,29 Jul 2025 11:12,23/05/2026 12:41,freya.edwards67@example.net,,  Freya Edwards,Refund request,medium,closed,Refund not received
+T-5409,19 Feb 2026 12:41,2026-08-07 13:12,ameliafraser@example.com,,Amelia Fraser,slot change,P3,done,Can't move my February slot
+T-5410,2026-01-27 09:41,2026-02-03 16:05,SMOORE9@EXAMPLE.NET,,Siobhan Moore,reschedule,medium,Resolved,Lesson cancelled at short notice
+T-5411,20250507 09:41,2025-05-12 13:05,benjamin.wood43@example.net,,Benjamin Wood,Payment,Normal,Resolved,Direct debit amount wrong
+T-5412,2025-06-19 15:20,22 Jun 2025 15:20,benjamin.wood43@example.net,,Benjamin Wood,Payment,P3,Resolved,Direct debit amount wrong
+T-5413,28-07-2025 19:20,30/07/2025 12:30,benjamin.wood43@example.net,+44 (0)7700 900574,Benjamin Wood,Booking,P2,closed,Class moved without notice
+T-5414,2026-08-12 12:41,2026-08-19 10:05,ravi_smith29@example.net,+44 7700 900590,Ravi Smith,Coach,2,Closed - fixed,Child not moved up a level
+T-5415,04 Oct 2026 12:30,,,07700 900590,Ravi Smith,billing issue,P2,Open,Direct debit amount wrong
+T-5416,2026-03-27 11:00,04 Apr 2026 14:12,Christopherward@example.com,07700 900038,Christopher Ward,Booking,P3,done,Can't move my March slot
+T-5417,22-11-2024 11:20,2024-11-24 10:05, callum_khan30@example.com ,,"KHAN, Callum",billing issue,P2,done,Refund not received
+T-5418,2025-01-04 13:30,06/01/2025 11:05,callum_khan30@example.com,,Callum Khan,slot change,2,done,Can't move my January slot
+T-5419,2026-04-28 11:30,20/06/2026 18:12,rjones79@example.com,,Rebecca Jones,lockers,Low,Resolved,Changing room not cleaned
+T-5420,2024-07-29 08:41,30/07/2024 10:12,ethan.allen98@example.com,,Ethan Allen,Booking,Low,Closed - fixed,Class moved without notice
+T-5421,"Nov 05, 2024 10:12",2024-11-07 14:20,ETHAN.ALLEN98@EXAMPLE.COM,,ethan allen,Timetable,P2,Resolved,Lesson cancelled at short notice
+T-5422,"Jan 14, 2025 15:30",19-01-2025 18:20,ethan.allen98@example.com,,Ethan Allen,Lesson cancellation,,Closed - fixed,Can't move my January slot
+T-5423,26 Mar 2026 19:12,12/11/2026 17:00,Ethan.Allen98@example.com,,Ethan Allen,Website,Low,resolved,Password reset email missing
+T-5424,2025-03-29 08:00,02/04/2025 10:30,fchen95@example.org,+44 7700 900666,freya chen,Lesson cancellation,medium,done,Class moved without notice
+T-5425,08-06-2024 19:00,04/10/2024 12:41,LEOBENNETT@EXAMPLE.COM,441632960425,"BENNETT, Leo",password reset,P3,resolved,Can't log in to the app
+T-5426,2025-03-04 10:12,2025-03-11 19:20,LEOWILSON707@EXAMPLE.COM,,leo wilson,Refund request,Normal,closed,Charged twice for March
+T-5427,24/03/2025 12:20,20250722 11:30,leowilson707@example.com,,Leo Wilson,Booking app,High,resolved,Password reset email missing
+T-5428,2026-01-31 12:30,2026-02-16 12:12,benjamin_brown31@example.net,447700900927,Benjamin Brown,charged twice,P3,Closed - fixed,Refund not received
+T-5429,23/01/2026 09:55,30/01/2026 10:41,Abailey25@example.org,,Aisha Bailey,Refund request,,Closed - fixed,Charged twice for January
+T-5430,29 Apr 2026 19:30,2026-05-23 15:05,ABAILEY25@EXAMPLE.ORG,,Aisha Bailey,teacher feedback,High,closed,Feedback on instructor
+T-5431,17/07/2026 11:12,,abailey25@example.org,,Aisha Bailey,Refund request,P2,pending,Refund not received
+T-5432,24 Jul 2026 08:20,27 Jul 2026 10:05,abailey25@example.org,(07700) 900 059,Aisha Bailey,Changing rooms,P3,Resolved,Car park full again
+T-5433,2025-10-01 19:20,2025-10-10 08:05,michael_thomas79@example.org,,Michael Thomas,Billing,,closed,Charged twice for October
+T-5434,2024-02-12 17:00,2024-03-08 16:00,fbegum75@example.org,,Ffion Begum,Changing rooms,high,done,Car park full again
+T-5435,2025-09-06 17:00,18 Sep 2025 10:00,CWARD85@EXAMPLE.NET,,Callum Ward,charged twice,2,resolved,Charged twice for September
+T-5436,2024-06-20 14:55,2024-06-27 15:12,josephhill@example.net,,Joseph Hill,charged twice,P1,Closed - fixed,Charged twice for June
+T-5437,17/06/2025 11:12,19/06/2025 13:05,megan.cook@example.net,,Megan Cook,reschedule,P1,Closed - fixed,Lesson cancelled at short notice
+T-5438,02/05/2026 15:20,08/05/2026 18:00,Isla.Bailey@example.net,,"BAILEY, Isla",Payment,,Closed - fixed,Direct debit amount wrong
+T-5439,2025-08-02 15:05,2026-09-06 15:00,ruby.thompson@example.net,,Ruby Thompson,Timetable,medium,resolved,Can't move my August slot
+T-5440,2024-08-14 09:00,2025-09-18 08:41,,,Hannah Smith,Lesson cancellation,P2,Closed - fixed,Class moved without notice
+T-5441,2024-12-15 11:05,2026-01-19 15:05,,,Joseph Chen,Booking,,Closed - fixed,Class moved without notice
+T-5442,20/07/2026 09:12,"Jul 27, 2026 08:00",michael.price@example.net,,"PRICE, Michael",Booking,High,resolved,Lesson cancelled at short notice
+T-5443,03/06/2026 09:55,,Leo.James@example.net,,"JAMES, Leo",Lesson cancellation,medium,In progress,Can't move my June slot
+T-5444,"Jan 12, 2025 16:41",15/01/2025 10:55,rebecca.phillips@example.net,,Rebecca Phillips,Lesson cancellation,Normal,done,Class moved without notice
+T-5445,2026-08-17 13:12,,fatima.bailey@example.net,,Fatima Bailey,slot change,P3,Open,Can't move my August slot
+T-5446,2025-06-03 16:41,2025-06-10 17:05,zara.edwards@example.net,,Zara Edwards,Booking,High,resolved,Lesson cancelled at short notice
+T-5447,20250327 11:41,31 Mar 2025 12:12,aisha.lee@example.net,,  Aisha Lee,Refund request,P2,done,Direct debit amount wrong
+T-5448,05-01-2026 08:41,06/01/2026 11:41,ALEXANDER.MORRIS@EXAMPLE.NET,,Alexander Morris,Refund request,High,Resolved,Refund not received
+T-5449,03-08-2025 18:41,07-09-2026 17:05,jennifer.scott@example.net,,Jennifer Scott,Timetable,P3,Closed - fixed,Lesson cancelled at short notice
+T-5450,10/10/2025 11:05,14/11/2026 15:20,YUSUF.AHMED@EXAMPLE.NET,,"AHMED, Yusuf",Payment,P3,Resolved,Refund not received

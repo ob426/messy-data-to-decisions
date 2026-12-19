@@ -1,0 +1,5 @@
+# Python 3.12+ (developed on 3.14). sqlite3 and difflib are in the standard library.
+pandas>=3.0
+numpy>=2.0
+matplotlib>=3.9
+pytest>=8.0

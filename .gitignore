@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+.ipynb_checkpoints/
+
+# Rebuilt by scripts/run_pipeline.py on every run
+data/processed/*.db
+data/processed/*.db-journal
